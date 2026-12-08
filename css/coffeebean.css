@@ -1,0 +1,570 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Raleway:wght@400;500;700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+body::-webkit-scrollbar {
+    display: none; 
+}
+.head{
+    margin-top: 20px;
+    padding-right: 50%;
+    padding-left: 60px;
+    font-size: 150%;
+    font-family: "Oswald", sans-serif;
+    color: #96746b;
+    font-weight: bolder;
+}
+.navi{
+    font-family: "Oswald", sans-serif;
+    text-decoration: none;
+    color: black;
+    text-align: right;
+  
+    margin-left: 10px;
+   
+ 
+}
+#header{
+    padding-bottom: 15px;
+    width: 100%;    
+   
+     
+}
+.ovr{
+    background-image:url('../Images/banner-bg.jpg');
+    background-size: cover;
+    /* background-position: center center; */
+    padding-top: 300px;
+    padding-bottom: 300px;
+    font-family: "Oswald", sans-serif;
+    width: 100%;
+}
+.ovrtxt{
+    padding-left: 80px;
+   
+}
+.ovrtxthead1{
+    font-size: 80px;
+   color:#c7a17a;
+   font-weight: bolder;
+   padding-right: 10px;
+}
+.ovrtxthead2{
+    font-size: 80px;
+   color: #96746b;
+   font-weight: bolder;
+   word-spacing: -4px;
+}
+.ovr .ovrtxt p{
+    letter-spacing: 2px;
+    color: white;
+    font-weight: 100;
+    margin-top: -8px;
+    font-size: 12px;
+    margin-bottom: 20px;
+    font-family: "Raleway", sans-serif;
+}
+   
+ 
+.butt{
+    font-family: "Oswald", sans-serif;
+    font-weight: lighter;
+    padding: 4px 5px 4px;
+    background-color: #19100F;
+    color: white;
+    text-decoration: none;
+}
+.boxes{
+    width: 95%;
+    height: 500px;
+    margin: 60px auto;
+}
+.season{
+    float: left;
+    background-image: url('../Images/ads-img1.jpg');
+    background-size: cover;
+    margin-left: 40px;  
+    width: 47%;
+    height: 400px;
+}   
+.coffeebun{
+    float: left;
+    margin-left: 60px;
+    background-image: url('../Images/ads-img2.jpg');
+    background-size: cover;
+    width: 45%;
+    height: 400px;
+}
+.season, .coffeebun{
+    position: relative;
+    background-position: center;
+}
+.clear1{
+    clear: both;
+}
+.bg1, .bg2{
+    font-family: "Oswald", sans-serif;
+    padding: 140px 50px 180px;
+    color: white;
+    margin-left: 30px;
+    margin-top: 0px;
+    font-size: 200%;
+    text-shadow: 2px 2px 4px black;
+}
+.bg1 a, .bg2 a{
+    color: white;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+.seasonal, .cfeebun{
+    margin: 0;
+    font-weight: bolder;
+}
+.here{
+    text-align: center;
+    font-family: "Oswald", sans-serif;
+ 
+}
+.hre{
+    font-family: "Raleway", sans-serif;
+    font-style: oblique;
+    color: #c7a17a;
+    font-size: 23px;
+    text-decoration: none;
+    
+ 
+}
+.coff{
+    font-style: normal;
+    color: black;
+    text-decoration: underline;
+    font-size: 30px;
+    font-weight: bolder;
+    text-decoration-color: #c7a17a;
+ 
+}
+.hre, .coff{
+    margin: 0;
+}
+.boxes1{
+    width: 95%;
+    margin: 10px auto;
+     
+   
+}
+.product{
+    float: left;
+    width: 22%;
+    margin-left: 3%;
+    height: auto;
+  
+   
+}
+ .cat1{
+    background-image: url('../Images/merch-img1.jpg');
+ }
+ .cat2{
+    background-image: url('../Images/merch-img2.jpg');
+ }
+ .cat3{
+    background-image: url('../Images/merch-img3.jpg');
+ }
+ .cat4{
+    background-image: url('../Images/merch-img4.jpg');
+ }
+ .cat5{
+    background-image: url('../Images/merch-img5.jpg');
+ }
+ .cat6{
+    background-image: url('../Images/merch-img6.jpg');
+ }
+ .cat7{
+    background-image: url('../Images/merch-img7.jpg');
+ }
+ .cat8{
+    background-image: url('../Images/merch-img8.jpg');
+ }
+ .cat9{
+    background-image: url('../Images/merch-img9.jpg');
+ }
+ .cat10{
+    background-image: url('../Images/merch-img10.jpg');
+ }
+ .cat11{
+    background-image: url('../Images/merch-img11.jpg');
+ }
+ .cat12{
+    background-image: url('../Images/merch-img12.jpg');
+ }
+ .cat1, .cat2, .cat3, .cat4, .cat5, .cat6, .cat7, .cat8,.cat9, .cat10, .cat11, .cat12{
+    height: 350px;
+    background-size: contain;
+    width: 100%;
+    background-position: center center;   
+    background-repeat: no-repeat; 
+    background-color: #d2d1d2;
+   
+}
+ 
+.clear1{
+    clear: both;
+}
+.name{
+    font-family: "Oswald", sans-serif;
+    font-weight: bolder;
+    text-indent: 0;
+    font-size: 20px ;
+    margin: 0;
+}
+.rating, .price{
+    font-family: "Raleway", sans-serif;
+    font-weight: lighter;
+    text-indent: 0;
+    margin: 0;
+}
+
+.ovr1{
+    background-image:url('../Images/discount-img.jpg');
+    background-size: cover;
+    background-position: center center;
+    padding-top: 120px;
+    padding-bottom: 120px;
+    font-family: "Oswald", sans-serif;
+    margin-top: 70px;
+    width: 97%;
+    margin-left: 40px;  
+ 
+}
+.ovrtxt1{
+    text-align: center;
+
+}
+.obli{
+    font-style: oblique;
+    color:white;
+    font-size: 20px;
+    text-decoration: none;
+    letter-spacing: 2px;
+    margin-bottom: -10px;
+}
+.ovrtxthead12{
+    font-size: 40px;
+   color:white;
+   font-weight: bolder;
+   padding-right: 10px;
+}
+.butt1{
+    font-family: "Oswald", sans-serif;
+    font-weight: lighter;
+    padding: 4px 5px 4px;
+    background-color:grey;
+    color: white;
+    text-decoration: none;
+    margin-right: 10px;
+    margin-top: 40px;
+}
+.boxes2{
+    width: 95%;
+    margin: 50px auto;
+    
+     
+   
+}
+.season1{
+    float: left;
+    background-image: url('../Images/ads-img3.jpg');
+    background-size: cover;
+    margin-left: 40px;
+    width: 45%;
+    height: 400px;
+    margin-top: 50px;
+    
+}   
+.coffeebun1{
+    float: left;
+    margin-left: 50px;
+    background-image: url('../Images/ads-img4.jpg');
+    background-size: cover;
+    width: 48%;
+    height: 400px;
+    margin-top: 50px;
+   
+
+}
+.bg3, .bg4{
+    position: absolute;
+    font-family: "Oswald", sans-serif;
+    padding: 140px 50px 180px;
+    color: white;
+    margin-left: 30px;
+    margin-top: 0px;
+    font-size: 200%;
+    text-shadow: 2px 2px 4px black;
+}
+.bg3 a, .bg4 a{
+    position: absolute;
+    color: white;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+.seasonal, .cfeebun{
+    margin: 0;
+    font-weight: bolder;
+}
+.season2{
+    float: left;
+    background-image: url('../Images/ads-img5.jpg');
+    background-size: cover;
+    margin-left: 40px;
+    width: 45%;
+    height: 400px;
+    margin-top: 40px;
+    margin-bottom: 30px ;
+}   
+.coffeebun2{
+    float: left;
+    margin-left: 50px;
+    background-image: url('../Images/ads-img6.jpg');
+    background-size: cover;
+    width: 48%;
+    height: 400px;
+    margin-top: 40px;
+    margin-bottom: 30px ;
+}
+.boxes3{
+    width: 95%;
+    margin: 0 auto;
+}
+.forms{
+    background-color:#D3D3D3;
+    width: 45%;
+    height: 650px;
+    margin: 20px 0 0 40px ;
+    border-radius: 2px;
+    float: left;    
+}
+.to{
+    background-color:#D3D3D3;
+    width: 48%;
+    height: 650px;
+    margin: 20px 0 0 50px;
+    border-radius: 2px;
+    float: right;    
+    padding: 20px;
+}
+.from{
+    padding: 20px;
+    font-family: "Oswald", sans-serif;
+
+}
+.rtime{
+    font-family: "Oswald", sans-serif;
+    font-weight: bolder;
+    font-size: 15px;
+    text-align: center;
+}
+.radio{
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+}
+.form-title{
+    text-align: center;
+    font-family: "Oswald", sans-serif;
+
+}
+#name{
+    Margin-top: 30px;
+}
+.form-label{
+    font-family: "Oswald", sans-serif;
+    font-weight: bolder;
+    font-size: 15px;
+    margin-bottom: 15px;
+    margin-left: 20px;  
+}
+.form-input{
+    width: 90%; 
+    padding: 10px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 5px;
+    margin-left: 20px;
+}
+.form-text{
+    width: 90%; 
+    padding: 100px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 5px;
+    margin-left: 20px;
+}
+.payment{
+    background-image: url('../Images/reservation-cards.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 90%;
+    height: 50px;
+    background-position: center center;
+    margin-left: 40px;
+}
+.conditioncheck{
+    font-family: "Oswald", sans-serif;
+    font-weight: bolder;
+    font-size: 15px;
+    margin-bottom: 10px;
+    margin-left: 20px;  
+}
+.conditioninput, .conditioncheck{
+    width: auto;
+   display: inline-block;
+   }
+.send{
+    font-family: "Oswald", sans-serif;
+    border: solid 1px #c7a17a;
+    background-color: #c7a17a;
+    text-align: center;
+    padding: 5px;
+    color: black;
+    width: 90%;
+    margin-left: 20px;
+}
+.f{
+    background-image: url('../Images/footer-img.jpg');
+    background-size: cover;
+    height: 400px;
+    width: 100%;
+    background-repeat: no-repeat;
+    margin-top: 50px;
+}
+
+.hours{
+    font-family: "Oswald", sans-serif;
+    color: white;
+    font-weight: lighter;
+    padding: 70px 120px;
+    float: left;
+}
+.hours-title{
+    font-family: "Oswald", sans-serif;
+    color: white;
+    font-weight: bolder;
+    font-size: 20px;
+    padding-bottom: 10px;
+    
+}
+.day{
+    font-family: "Raleway", sans-serif;
+    color: white;
+    font-weight: 900;
+    padding-left: 30px;
+}
+td{
+    list-style-type: none;
+    font-family: "Raleway", sans-serif;
+    font-weight: lighter;
+}
+.latest{
+
+    font-family: "Oswald", sans-serif;
+    color: white;
+    font-weight: lighter;
+    padding: 70px 35px;
+    float: left;
+}
+.post{
+    list-style-type: none;
+}
+.li-head{
+    font-family: "Oswald", sans-serif;
+    color: white;
+    font-weight: bolder;
+    font-size: 15px;
+    padding-bottom: 5px;
+}
+.li-body{
+    font-family: "Raleway", sans-serif;
+    color:  #c7a17a;
+    font-weight: lighter;
+}
+.contact{
+    font-family: "Oswald", sans-serif;
+    color: white;
+    font-weight: lighter;
+    padding: 70px 35px;
+    float: left;
+}
+.info{
+    font-family: "Raleway", sans-serif;
+    color: #c7a17a;
+    font-weight: lighter;
+}
+.postt{
+    padding-top: 10px;
+    font-family: "Oswald", sans-serif;
+    color: white;
+    font-weight: bolder;
+    font-size: 20px;
+}
+.bottom{
+    background-color: #19100F;
+    height: 100px;
+    width: 100%;
+}
+.asa, .ka{
+    height: 40px;
+    margin-top: 20px;
+}
+.ka{
+    background-color: #c7a17a;
+    border: none;
+    color: black;
+    padding: 5px 10px;
+}
+.locations{
+    font-family: "Oswald", sans-serif;
+    color: white;
+    font-weight: lighter;
+    padding: 70px 35px;
+    float: left;
+}
+
+.foot-left{
+    font-family: "Oswald", sans-serif;
+    color: white;
+    font-weight: bolder;
+    font-size: 25px;
+    padding-top: 30px;
+    padding-left: 150px;
+    text-align: left;
+
+}
+.foot-left, .foot-center, .foot-right{
+    float: left;
+    width: 33%;
+}
+.foot-center{
+    text-align: center;
+    padding-top: 30px;
+    padding-left: 60px;
+
+}
+.foot-center img{
+     width: 30px;
+    height: 30px;
+    margin: 0 3px;
+}
+.foot-right{
+    text-align: right;
+    padding-right: 150px;
+    font-family: "Raleway", sans-serif;
+    padding-top: 35px;
+    font-weight: lighter;
+    color: white;
+}
